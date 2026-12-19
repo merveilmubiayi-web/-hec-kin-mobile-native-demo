@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "HEC-KIN Mobile Démo",
+    "slug": "hec-kin-mobile-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "heckin-demo",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cd.hec-kin.mobile.demo"
+    },
+    "android": {
+      "package": "cd.hec-kin.mobile.demo",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#073B83"
+      }
+    },
+    "extra": {
+      "demoMode": true,
+      "realPaymentsEnabled": false
+    }
+  }
+}
