@@ -1,0 +1,25 @@
+name: Import Expo project ZIP
+on:
+  push:
+    branches: [main]
+    paths:
+      - "hec-kin-mobile-native-expo57.zip"
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract native project
+        run: |
+          unzip -q hec-kin-mobile-native-expo57.zip -d /tmp/hec-kin-import
+          cp -R /tmp/hec-kin-import/hec-kin-mobile-native/. .
+          rm -rf /tmp/hec-kin-import hec-kin-mobile-native-expo57.zip
+      - name: Commit project files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Importer le projet natif HEC-KIN Mobile Expo 57"
+          git push
