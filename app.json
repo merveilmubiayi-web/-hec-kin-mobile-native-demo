@@ -25,6 +25,9 @@
     "extra": {
       "demoMode": true,
       "realPaymentsEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
     }
   }
 }
