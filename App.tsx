@@ -5,7 +5,7 @@ import {
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import QRCode from 'react-native-qrcode-svg';
-import Svg, { Path, Circle, Rect, Line } from 'react-native-svg';
+import Svg, { Path, Circle, Rect } from 'react-native-svg';
 import {
   ACADEMIC_YEAR, EVENTS, FACULTIES, FILIERES, INITIAL_ACTIVITIES,
   INITIAL_FEES, INITIAL_PROFILE, OPERATORS, Fee, Profile, Screen,
