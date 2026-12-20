@@ -16,7 +16,7 @@
       "bundleIdentifier": "cd.hec-kin.mobile.demo"
     },
     "android": {
-      "package": "cd.hec-kin.mobile.demo",
+      "package": "cd.heckin.mobile.demo",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#073B83"
