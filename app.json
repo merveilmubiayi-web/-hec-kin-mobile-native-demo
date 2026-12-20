@@ -23,6 +23,9 @@
       }
     },
     "extra": {
+      "eas": {
+        "projectId": "7c97e232-b343-429f-9109-7543997f740c"
+      },
       "demoMode": true,
       "realPaymentsEnabled": false
     },
